@@ -1,0 +1,14 @@
+{
+    "staff": {
+        "password": "10176e7b7b24d317acfcf8d2064cfd2f24e154f7b5a96603077d5ef813d6a6b6",
+        "role": "staff"
+    },
+    "c": {
+        "password": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+        "role": "customer"
+    },
+    "d": {
+        "password": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+        "role": "customer"
+    }
+}

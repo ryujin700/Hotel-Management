@@ -1,0 +1,30 @@
+[
+    {
+        "timestamp": "2025-04-05 20:32:51",
+        "event": "Payment: Room 505 booking for c marked as Paid."
+    },
+    {
+        "timestamp": "2025-04-05 20:32:54",
+        "event": "Payment: Room 402 booking for d marked as Paid."
+    },
+    {
+        "timestamp": "2025-04-05 20:33:01",
+        "event": "Payment: Room 101 booking for d marked as Paid."
+    },
+    {
+        "timestamp": "2026-08-30 18:13:29",
+        "event": "Booking archived: Room 101 for d."
+    },
+    {
+        "timestamp": "2026-08-30 18:13:29",
+        "event": "Booking archived: Room 201 for c."
+    },
+    {
+        "timestamp": "2026-08-30 18:13:29",
+        "event": "Booking archived: Room 402 for d."
+    },
+    {
+        "timestamp": "2026-08-30 18:13:29",
+        "event": "Booking archived: Room 505 for c."
+    }
+]

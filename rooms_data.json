@@ -1,0 +1,948 @@
+[
+    {
+        "room_number": 101,
+        "room_type": "Single",
+        "area": "200 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "Twin Beds",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [
+            {
+                "guest": "c",
+                "checkin_date": "2025-04-05",
+                "checkout_date": "2025-04-16",
+                "calculated_rate": 1100,
+                "payment_status": "Pending",
+                "status": "force_checked_out",
+                "booking_id": "f82334b9b6584ff49897d9003391972c"
+            }
+        ],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 102,
+        "room_type": "Single",
+        "area": "220 sq. ft.",
+        "view_type": "Pool View",
+        "bed_type": "Queen",
+        "ac": true,
+        "features": [
+            "Minibar",
+            "Work Desk"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle"
+        ],
+        "rate_plan": "Room with Breakfast",
+        "special_features": [
+            "Smart Room Controls"
+        ],
+        "customization": [
+            "Late Check-out"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 103,
+        "room_type": "Single",
+        "area": "300 sq. ft.",
+        "view_type": "Garden View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Safe",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "VIP Services"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 104,
+        "room_type": "Single",
+        "area": "320 sq. ft.",
+        "view_type": "Sea View",
+        "bed_type": "Queen",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Work Desk",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron"
+        ],
+        "rate_plan": "Room with Breakfast",
+        "special_features": [
+            "Jacuzzi"
+        ],
+        "customization": [
+            "Late Check-out"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 105,
+        "room_type": "Single",
+        "area": "200 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "Twin Beds",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 106,
+        "room_type": "Single",
+        "area": "200 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "Twin Beds",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 107,
+        "room_type": "Single",
+        "area": "200 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "Twin Beds",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 108,
+        "room_type": "Single",
+        "area": "200 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "Twin Beds",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [
+            {
+                "guest": "d",
+                "checkin_date": "2025-04-05",
+                "checkout_date": "2025-04-06",
+                "calculated_rate": 100,
+                "payment_status": "Pending",
+                "status": "force_checked_out",
+                "booking_id": "f0e56c594efc4659a28930d24e989a01"
+            }
+        ],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 201,
+        "room_type": "Double",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 202,
+        "room_type": "Double",
+        "area": "420 sq. ft.",
+        "view_type": "Pool View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Work Desk",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron"
+        ],
+        "rate_plan": "Room with Breakfast",
+        "special_features": [
+            "Jacuzzi"
+        ],
+        "customization": [
+            "Late Check-out"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 203,
+        "room_type": "Double",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 204,
+        "room_type": "Double",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [
+            {
+                "guest": "d",
+                "checkin_date": "2025-04-05",
+                "checkout_date": "2025-04-06",
+                "calculated_rate": 150,
+                "payment_status": "Pending",
+                "status": "force_checked_out",
+                "booking_id": "1696de91921b40589b37709e29a06893"
+            }
+        ],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 205,
+        "room_type": "Double",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [
+            {
+                "guest": "d",
+                "checkin_date": "2025-04-05",
+                "checkout_date": "2025-04-06",
+                "calculated_rate": 150,
+                "payment_status": "Pending",
+                "status": "force_checked_out",
+                "booking_id": "ac36cb124cce49a2bd0cdbe540541d05"
+            }
+        ],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 206,
+        "room_type": "Double",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 207,
+        "room_type": "Double",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 208,
+        "room_type": "Double",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 301,
+        "room_type": "Executive",
+        "area": "500 sq. ft.",
+        "view_type": "Hill View",
+        "bed_type": "Queen",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Work Desk",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Safe",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Smart Room Controls"
+        ],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 302,
+        "room_type": "Suite",
+        "area": "650 sq. ft.",
+        "view_type": "Sea View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Balcony",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron",
+            "Safe"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Jacuzzi",
+            "VIP Services"
+        ],
+        "customization": [
+            "Late Check-out",
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [
+            {
+                "guest": "c",
+                "checkin_date": "2025-04-05",
+                "checkout_date": "2025-04-24",
+                "calculated_rate": 5700,
+                "payment_status": "Pending",
+                "status": "force_checked_out",
+                "booking_id": "904f052192be498d9c51828d88d7a235"
+            }
+        ],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 303,
+        "room_type": "Executive",
+        "area": "500 sq. ft.",
+        "view_type": "Hill View",
+        "bed_type": "Queen",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Work Desk",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Safe",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Smart Room Controls"
+        ],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 304,
+        "room_type": "Executive",
+        "area": "500 sq. ft.",
+        "view_type": "Hill View",
+        "bed_type": "Queen",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Work Desk",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Safe",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Smart Room Controls"
+        ],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 305,
+        "room_type": "Executive",
+        "area": "500 sq. ft.",
+        "view_type": "Hill View",
+        "bed_type": "Queen",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Work Desk",
+            "Blackout Curtains"
+        ],
+        "equipment": [
+            "TV",
+            "Safe",
+            "Hairdryer"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Smart Room Controls"
+        ],
+        "customization": [
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 401,
+        "room_type": "Deluxe",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 402,
+        "room_type": "Deluxe",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 403,
+        "room_type": "Deluxe",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 404,
+        "room_type": "Deluxe",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 405,
+        "room_type": "Deluxe",
+        "area": "400 sq. ft.",
+        "view_type": "City View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Blackout Curtains",
+            "Balcony"
+        ],
+        "equipment": [
+            "TV",
+            "Hairdryer",
+            "Safe"
+        ],
+        "rate_plan": "Room Only",
+        "special_features": [
+            "Bathtub"
+        ],
+        "customization": [
+            "Extra Bed",
+            "Early Check-in"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 501,
+        "room_type": "Suite",
+        "area": "650 sq. ft.",
+        "view_type": "Sea View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Balcony",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron",
+            "Safe"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Jacuzzi",
+            "VIP Services"
+        ],
+        "customization": [
+            "Late Check-out",
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 502,
+        "room_type": "Suite",
+        "area": "650 sq. ft.",
+        "view_type": "Sea View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Balcony",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron",
+            "Safe"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Jacuzzi",
+            "VIP Services"
+        ],
+        "customization": [
+            "Late Check-out",
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 503,
+        "room_type": "Suite",
+        "area": "650 sq. ft.",
+        "view_type": "Sea View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Balcony",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron",
+            "Safe"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Jacuzzi",
+            "VIP Services"
+        ],
+        "customization": [
+            "Late Check-out",
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 504,
+        "room_type": "Suite",
+        "area": "650 sq. ft.",
+        "view_type": "Sea View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Balcony",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron",
+            "Safe"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Jacuzzi",
+            "VIP Services"
+        ],
+        "customization": [
+            "Late Check-out",
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    },
+    {
+        "room_number": 505,
+        "room_type": "Suite",
+        "area": "650 sq. ft.",
+        "view_type": "Sea View",
+        "bed_type": "King",
+        "ac": true,
+        "features": [
+            "Closet",
+            "Minibar",
+            "Balcony",
+            "Sofa"
+        ],
+        "equipment": [
+            "TV",
+            "Electric Kettle",
+            "Iron",
+            "Safe"
+        ],
+        "rate_plan": "Room with Breakfast + Lunch/Dinner",
+        "special_features": [
+            "Jacuzzi",
+            "VIP Services"
+        ],
+        "customization": [
+            "Late Check-out",
+            "Extra Bed"
+        ],
+        "status": "available",
+        "bookings": [],
+        "cleaning_status": "Cleaned"
+    }
+]
